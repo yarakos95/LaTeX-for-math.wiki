@@ -1,6 +1,8 @@
-参考
+# 参考文献
 
-- パッケージガイド
-  - [User’s Guide for the amsmath Package (Version 2.1)](http://texdoc.net/texmf-dist/doc/latex-dev/amsmath/amsldoc.pdf) [PDF]
-  - [amsmathパッケージユーザガイド ( Version 2.1 )](https://www.latex-project.org/help/documentation/amsldoc_jpn.pdf) [PDF]
-  - [The mathtools package](https://ftp.kddilabs.jp/CTAN/macros/latex/contrib/mathtools/mathtools.pdf) [PDF]
+それぞれの記事やtips の末(網掛けになっているここ)に参考となっているドキュメントを明記しています．
+適宜参照してください．
+
+また，末に記載している参考文献の他に調べる手立てとしていくつかのWeb ページやドキュメントを以下の記事で紹介している．
+
+[ほげほげ](https://github.com/Yarakashi-Kikohshi/LaTeX-for-math/wiki/LaTeX-info)
