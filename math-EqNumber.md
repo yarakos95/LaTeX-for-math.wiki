@@ -12,28 +12,31 @@ amsmath では，`\eqref` にすると丸括弧`()` 付きで式番号が相互�
 [^showonlyrefs]: 逆に，括弧を付けてほしくないけれど，`showonlyrefs` を使いたい場合にはどうするのだろう．
 
 # 式番号を節でリセットしたい
-<!--
+
+
 <details><summary>再定義することによるリセット方法 (折りたたみ)</summary>
 <div>
--->
+
 通常$\rm\LaTeX$ では，数式番号を（節番号．式の通し番号）として出力される．これを節ごとの式の通し番号にする場合には`\theequation` をプリアンブルで再定義することによって可能にする．
 
 ```tex
 \renewcommand{\theequation}{\thesection.\arabic{equation}}
 ```
 しかし，この場合では，数式番号のカウンタをいちいち`\setconter` で指定しない限りには新しい節や章の開始ではゼロにリセットされない．
-<!--
+
+
 </div></details>
--->
+
 `\numberwithin` コマンドをプリアンブルで設定することで，数式の式番号を節番号に結び付けて，自動的にカウンタをリセットすることが出来る．
 
 ```tex
 \numberwithin{equation}{section}  % <-- これを置くだけ!!
 ```
-<!--
+
+
 <details><summary>LaTeX レベルでの修正 (折りたたみ)</summary>
 <div>
--->
+
 筆者はどこかで見た以下のようなことをしていたが，`\numberwithin` コマンドの方が断然簡単に設定できて良い．実はこの方法であってもsection で式番号がリセットされるので，これでも良い．[^texonlatex]
 
 [^texonlatex]: $\rm\TeX$ on $\rm\LaTeX$ でしか使用していないので，実は良くない挙動をしている可能性もある．筆者が使っていた分には異常はなかった．
@@ -44,9 +47,10 @@ amsmath では，`\eqref` にすると丸括弧`()` 付きで式番号が相互�
 \@addtoreset{equation}{section}  % ここでsection ごとに式番号をリセットしている
 \makeatother
 ```
-<!--
+
+
 </div></details>
--->
+
 
 # 式番号のスタイルを変更したい
 

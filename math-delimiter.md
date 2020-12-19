@@ -38,10 +38,9 @@
 
 すなわち，思ったよりも大きいデリミタが生成されることがあるということである．
 
-<!--
+
 <details><summary>デリミタが上手く自動調整されない例 (折りたたみ)</summary>
 <div>
--->
 
 初めに考えられるような状況は，総和作用素の上下に範囲を指定する添え字を置くことのようだ．
 
@@ -70,10 +69,9 @@
 ![math-bracket.png](https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/590705/3f7fc3d6-9fe5-c0e9-f6b8-6e34ecc4e0d8.png)
 
 
-<!--
+
 </div>
 </details>
--->
 
 
 手動的にデリミタのサイズを調整する方法は以下のようなコマンドのセットがある．
@@ -89,10 +87,10 @@
 括弧や垂直棒は，数式を囲う場合がよくある．手動か自動かを問わずとも，一つ一つにサイズ調整のコマンドをデリミタに付与していくのは煩雑である．
 新たなコマンドとして定義してしまった方が良い．
 
-<!--
+<
 <details><summary>amsmath での方法(折りたたみ)</summary>
 <div>
--->
+
 
 amsmath パッケージでは以下のような方法による定義を紹介している．．
 
@@ -105,10 +103,10 @@ amsmath パッケージでは以下のような方法による定義を紹介し
 
 定義コマンド内で`\left`~`\right` で対応関係を採っても良いのだが，それでは大きすぎる場合などが生じた際に手動で調整するには新たにコマンドを定義する必要が生じる．
 そこで，mathtools で定義されている`\DeclarePairedDelimiter` を用いよう．これは，`\providecommand` よりも対応するデリミタに対してフレキシブルなコマンドを定義することが出来る．
-<!--
+<
 </div>
 </details>
--->
+
 
 mathtools では，対応するデリミタを定義する`\DeclarePairedDelimiter` をサポートしている．このコマンドで定義されたコマンドには，以下のような特徴がある．
 
@@ -182,10 +180,10 @@ abs-example1.tex の場合，`\DeclarePairedDelimiter` で定義した`\abs` が
 
 abs-example2.tex ではphysics で`\abs` が定義されているため，新たに定義することが出来ない．(タイプセットエラーになる)
 
-<!--
+<
 <details><summary>Extension DeclarePairedDelimiter(折りたたみ)</summary>
 <div>
--->
+
 少し発展的なコマンドの利用方法を紹介しておくが，パッケージガイドを読んでいてもいま一つ理解できていないので，紹介程度にとどめておく．
 (cf: mathtools p.26, §3.6 Paired delimiters)
 
@@ -218,7 +216,6 @@ abs-example2.tex ではphysics で`\abs` が定義されているため，新た
 [^braket]: [braket.sty | CTAN](https://www.ctan.org/pkg/braket) から．使い方に関しては「[TeX でディラックのブラケットを書く - Qiita](https://qiita.com/gon_phys/items/55fef99f67fd930a4a88)」に詳しい．
 
 この場合でももちろんphysics パッケージとの併用と同様の結果が生じる可能性がある．
-<!--
+<
 </div>
 </details>
--->
