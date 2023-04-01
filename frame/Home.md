@@ -21,7 +21,7 @@ amsmath は[AMS: America Mathematical Socity](https://www.ams.org/home/page) が
 
 多くの数式環境をサポートするパッケージではamsmath に依存するパッケージとなっている．
 
-
+https://github.com/Yarakashi-Kikohshi/LaTeX-for-math/labels/bug
 
 # 留意
 
