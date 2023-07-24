@@ -1,5 +1,8 @@
 > **important**
 > this is important
 
-> [!note]\
+> [!Note]\
+> this is note
+
+> **Note**\
 > this is note
