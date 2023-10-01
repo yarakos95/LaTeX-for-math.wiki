@@ -6,6 +6,8 @@ LaTeX で数式を書くためのWiki です．<br>
 > [!note]
 > このプロジェクトは棄却されました。
 
+[basic.md](basic.md) & [basic](basic)
+
 # 作成者
 
 やらかしの貴公子です．<br>
